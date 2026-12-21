@@ -1,11 +1,16 @@
 <!doctype html><html lang="id"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin Brankas</title>
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="admin.webmanifest">
+<meta name="theme-color" content="#0b1d2b">
+<meta name="apple-mobile-web-app-title" content="Admin BF">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <style>body{font:14px system-ui,sans-serif;background:#0b1220;color:#e5e7eb;max-width:900px;margin:auto;padding:1rem}
 .c{background:#111c33;border:1px solid #ffffff1f;border-radius:14px;padding:12px 14px;margin:10px 0}h3{margin:18px 0 4px}small{color:#94a3b8}
 button,select,input{font:inherit;border-radius:10px;border:1px solid #ffffff2a;background:#1b2a4a;color:#fff;padding:7px 12px;cursor:pointer}
 button.ok{background:#16a34a}button.no{background:#dc2626}label{display:block;margin:2px 0}canvas{width:100%;margin:8px 0;border-radius:10px;background:#fff}
 .t{font-size:12px;border-radius:99px;padding:1px 8px;background:#334155}</style>
-<body><h2>🔐 Admin Brankas Dokumen</h2>
+<body><div style="display:flex;align-items:center;gap:12px;margin-bottom:6px"><img src="icons/icon-192.png" alt="Logo BF" width="52" height="52" style="border-radius:12px;border:1px solid #ffffff2a"><h2 style="margin:0">Admin Brankas Dokumen</h2></div>
 <div id="login"><p>Masuk sebagai pemilik (tautan masuk dikirim ke email).</p><input id="em" type="email" placeholder="email pemilik"> <button id="go">Kirim tautan</button> <small id="lm"></small></div>
 <div id="app" hidden><button id="out">Keluar</button> <button id="notif">Aktifkan notifikasi browser</button>
 <h3>Lihat dokumen (tercatat &amp; dinotifikasi)</h3><select id="ds"></select> <button id="ob">Buka</button><div id="ov"></div>
