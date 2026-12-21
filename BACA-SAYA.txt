@@ -1,0 +1,14 @@
+PASANG IKON APLIKASI (Add to Home Screen)
+
+1. Extract zip ini, lalu salin SEMUA isinya (manifest.webmanifest, folder icons,
+   tambah_ikon.py, snippet-head.html) ke folder Fathur, sejajar dengan index.html.
+2. Buka PowerShell di folder Fathur:
+     cd "C:\Users\SUGIARTO\Downloads\Portofolio Bagas Fathurrahman\Fathur"
+     python tambah_ikon.py
+   (Script menambah 5 baris ke index.html dan membuat cadangan index.html.bak.
+    Kalau gagal, tempel isi snippet-head.html manual tepat di atas </head>.)
+3. git status   (pastikan tidak ada .pdf / dokumen_privat)
+   git add .
+   git commit -m "tambah ikon aplikasi"
+   git push
+4. Tunggu 1-2 menit, buka situs di ponsel, lalu Add to Home Screen.
